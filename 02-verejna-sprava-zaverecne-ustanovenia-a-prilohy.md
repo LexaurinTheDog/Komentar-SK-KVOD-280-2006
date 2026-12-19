@@ -474,7 +474,7 @@ Paragraf 13d je prechodným ustanovením k zmenám účinným od 23. mája 2020.
 
 **Odsek 4** zabezpečuje kontinuitu osvedčení vodiča vydaných do 23. mája 2020 – považujú sa za osvedčenia podľa § 11 ods. 7 v novom znení a platia do vyznačeného dátumu. Text obsahuje zrejmú chybu v písaní („vodičavydané“), ktorá nemá vplyv na obsah. **Odsek 5** obdobne zachováva platnosť kvalifikačných kariet vydaných pred 23. májom 2020.
 
-**Odsek 6** odkladá uplatnenie e-learningu v kurzoch základnej kvalifikácie (§ 4 ods. 2) a pravidelného výcviku (§ 9 ods. 2) na 1. januára 2021. E-learning je teda možné započítať len do výučby, ktorá sa uskutočnila od tohto dňa, a len v rozsahu podľa prílohy č. 1.
+**Odsek 6** odkladá uplatnenie e-learningu v kurzoch základnej kvalifikácie (§ 4 ods. 2) a pravidelného výcviku (§ 9 ods. 2) na 1. január 2021. E-learning je teda možné započítať len do výučby, ktorá sa uskutočnila od tohto dňa, a len v rozsahu podľa prílohy č. 1.
 
 Príklad: Kvalifikačná karta vydaná v roku 2018 s platnosťou do roku 2023 zostala podľa ods. 5 v platnosti aj po zmene zákona; vodič nemusel žiadať o novú kartu len z dôvodu novely.
 
