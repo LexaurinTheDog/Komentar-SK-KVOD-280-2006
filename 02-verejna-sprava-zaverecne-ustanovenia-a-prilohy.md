@@ -440,7 +440,7 @@ Ustanovenie je dnes vyčerpané. Zachováva sa v texte ako prechodné pravidlo, 
 >
 > (3) Konania začaté a právoplatne neskončené pred 1. januárom 2016 sa dokončia podľa doterajších predpisov.
 
-Paragraf 13b je prechodným ustanovením k zmene účinnej od 1. januára 2016. Jeho štruktúra predznamenáva neskorší § 13d – zákon pri sprísnení požiadaviek na školiace strediská opakovane volí model povinného „preregistrovania“ s automatickým zánikom pôvodných registrácií.
+Paragraf 13b je prechodným ustanovením k zmene účinnej od 1. januára 2016. Jeho štruktúra predznamenáva neskorší § 13d – zákon pri zmenách požiadaviek na školiace strediská opakovane volí model povinného „preregistrovania“ s automatickým zánikom pôvodných registrácií.
 
 **Odsek 1** stanovoval, že ak prevádzkovateľ s registráciou na kurzy základnej kvalifikácie alebo pravidelného výcviku nepožiadal do 31. augusta 2016 o zmenu registrácie v súlade s novým znením a registrácia nebola zmenená, registrácia zanikla 31. októbra 2016. Zánik nastal zo zákona; z textu vyplýva, že rozhodujúce bolo nielen podanie žiadosti, ale aj to, či registrácia bola zmenená („a registrácia nebola zmenená“). Prevádzkovateľ, ktorý žiadosť podal, ale ktorého registrácia zmenená nebola, je preto v situácii, ktorú zákon výslovne nerieši; z dikcie však vyplýva, že k zániku dôjde len pri kumulatívnom splnení oboch podmienok.
 
