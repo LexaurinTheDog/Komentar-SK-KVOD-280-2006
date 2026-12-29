@@ -390,6 +390,11 @@ Paragraf 4b je katalógom povinností prevádzkovateľa školiaceho strediska a 
 
 Príklad: Lektor zaznamená na identifikačnom zariadení učebne účasť piatich účastníkov, z ktorých traja na výučbe fyzicky nie sú. Ide o porušenie ods. 2 písm. i) a j), ktoré je správnym deliktom s pokutou od 10 000 do 15 000 eur [§ 11e ods. 1 písm. c)] a pre svoj klamlivý účel aj dôvodom zrušenia registrácie; dotknutým vodičom môže byť zrušené osvedčenie podľa § 4c ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/12/2024](https://obcan.justice.sk/content/public/item/150069e5-e68e-4024-a531-aedae0c0602b) — 25. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-12-2024.md)
+  > „Právna úprava tiež umožňuje, aby obe konania mali svoj základ v totožných skutkových okolnostiach, čo vyplýva z toho, že porušenie povinnosti stanovenej v § 4b ods. 1 písm. e) zákona č. 280/2006 Z. z. môže mať za právny následok nielen uloženie pokuty podľa § 11e ods. 1 písm. c) zákona č. 280/2006 Z. z. (v sankčnom rozsahu od 10000 do 15000 eur), ale súčasne môže byť relevantným a samostatne postačujúcim právnym dôvodom pre zrušenie registrácie podľa § 4c ods. 1 písm. c) uvedeného zákona.“
+
 ### § 4c — Zrušenie registrácie
 
 **Znenie predpisu:**
@@ -423,6 +428,13 @@ Ustanovenie upravuje zrušenie registrácie ako najprísnejšie opatrenie voči 
 **Odsek 4** ukladá oznámiť zrušenie živnostenskému úradu, čím sa zabezpečuje súlad medzi verejnoprávnou registráciou a živnostenským oprávnením (porov. § 4a ods. 8).
 
 Príklad: Stredisku bola za nevedenie dokumentácie uložená pokuta, ktorá nadobudla právoplatnosť v marci. V nasledujúcom roku orgán dozoru zistí rovnaké porušenie aj napriek predchádzajúcemu upozorneniu. Keďže k nemu došlo v lehote 24 mesiacov, okresný úrad v sídle kraja registráciu zruší podľa ods. 1 písm. b) a stredisko sa päť rokov nemôže znovu registrovať.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/12/2024](https://obcan.justice.sk/content/public/item/150069e5-e68e-4024-a531-aedae0c0602b) — 25. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-12-2024.md)
+  > „Správny súd podľa kasačného súdu pristúpil k aplikácii vyššie sformulovaných kritérií právne korektne, keď vo vzťahu k žalobcovi skonštatoval, že odňatie (zrušenie) povolenia (licencie) na prevádzkovanie určitej činnosti je intenzitou zásahu do sféry subjektívnych práv žalobcu porovnateľné s trestom zákazu činnosti upraveným Trestným zákonom. Ide o sankciu zásadnej povahy, spočívajúcu v tom, že odrádza potenciálnych páchateľov od úvahy neplniť si povinnosti prevádzkovateľa školiaceho strediska.“
+  >
+  > „Kasačný súd predovšetkým konštatuje, že legislatívna konštrukcia ustanovení § 4c a § 11e zákona č. 280/2006 Z. z. v znení zákona č. 386/2019 Z. z. nevylučuje, aby sa konanie o pokute a konanie o zrušení registrácie začali a viedli oddelene, nakoľko z formálneho hľadiska zákon nepovažuje konanie o zrušení registrácie za konanie o správnom delikte.“
 
 ### § 4d — Zánik registrácie
 

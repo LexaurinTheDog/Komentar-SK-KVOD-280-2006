@@ -242,6 +242,11 @@ Paragraf 11e upravuje správne delikty prevádzkovateľa školiaceho strediska. 
 
 Príklad: Prevádzkovateľ nezaslal hlásenie o začatí kurzu (pokuta 1 000 až 2 000 eur) a zároveň vykonal výučbu v neschválenej učebni (2 000 až 10 000 eur). V spoločnom konaní sa uloží jedna pokuta v rámci sadzby 2 000 až 10 000 eur.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/12/2024](https://obcan.justice.sk/content/public/item/150069e5-e68e-4024-a531-aedae0c0602b) — 25. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-12-2024.md)
+  > „Kasačný súd predovšetkým konštatuje, že legislatívna konštrukcia ustanovení § 4c a § 11e zákona č. 280/2006 Z. z. v znení zákona č. 386/2019 Z. z. nevylučuje, aby sa konanie o pokute a konanie o zrušení registrácie začali a viedli oddelene, nakoľko z formálneho hľadiska zákon nepovažuje konanie o zrušení registrácie za konanie o správnom delikte.“
+
 ### § 11f — Priestupky
 
 **Znenie predpisu:**

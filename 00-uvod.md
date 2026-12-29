@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vykladá znenie účinné od **13. 4. 2021** podľa oficiálneho portálu [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2006/280/20210413.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2006/280/ZZ_2006_280_20210413.pdf)). Doslovné znenie bolo prevzaté strojovo a overené kontrolným súčtom SHA-256; výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie.** Ku dňu spracovania (19. 12. 2026) nie je na Slov-Lexe evidované žiadne budúce znenie.
+Komentár vykladá znenie účinné od **13. 4. 2021** podľa oficiálneho portálu [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2006/280/20210413.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2006/280/ZZ_2006_280_20210413.pdf)). Doslovné znenie bolo prevzaté strojovo a overené kontrolným súčtom SHA-256; výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Ku dňu spracovania (19. 12. 2026) nie je na Slov-Lexe evidované žiadne budúce znenie.
 
 ## Základné údaje
 
