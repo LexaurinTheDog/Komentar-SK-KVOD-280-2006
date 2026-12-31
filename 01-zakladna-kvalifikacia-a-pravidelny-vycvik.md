@@ -76,6 +76,14 @@ Príklad: Elektrikár stavebnej firmy vezie nákladným vozidlom skupiny C na st
 
 #### Systém základnej kvalifikácie
 
+<a name="jud-sk-06be446433e99b580673"></a>
+
+**Vstup do kurzu a preukázanie praktického výcviku.** V bode 56 súd odlíšil oprávnenie skupiny C potrebné na účasť na kurze od splnenia požiadaviek zrýchlenej základnej kvalifikácie. Pri posúdení vydania potvrdenia zdôraznil osobné vedenie výcvikového vozidla s inštruktorom. Samotné vodičské oprávnenie nenahradilo predpísané jazdy.
+
+[Správny súd v Košiciach · 3S/13/2024 · 27. 3. 2025 · ECLI:SK:SPSKE:2025:0924100366.3](judikatura/SS-KE-3S-13-2024.md)
+
+> „Získanie vodičského oprávnenia skupiny C je v zmysle § 2 ods. 1 písm. a) zákona č. 280/2006 Z.z. podmienkou pre podrobenie sa kurzu základnej kvalifikácie vodiča nákladnej dopravy, pričom zo žiadneho ustanovenia ďalej nevyplýva, že by v tomto dôsledku, bolo možné o účastníkovi kurzu zrýchlenej základnej kvalifikácie vodiča nákladnej dopravy, o ktorý sa jednalo v danej veci, usudzovať, že disponuje zručnosťami potrebnými na úspešné ukončenie kurzu a vydať mu potvrdenie o absolvovaní kurzu bez reálneho absolvovania jázd v zmysle prílohy č. 1, oddielu 3 zákona č. 280/2006 Z. z.“
+
 ### § 3 — Základná kvalifikácia
 
 **Znenie predpisu:**
